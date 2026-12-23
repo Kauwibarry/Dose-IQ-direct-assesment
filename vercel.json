@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/go/assessment",
+      "destination": "/api/go-assessment"
+    },
+    {
       "source": "/:lang(en|de|fr|it|es|pt|nl|pl|cs)/contact",
       "destination": "/contact.html"
     },
